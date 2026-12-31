@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Aditya Nugraha Syaputra</title>
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-white text-slate-800">
+
+    <!-- NAVBAR -->
+    <header class="fixed top-0 left-0 z-50 w-full bg-white shadow">
+        <nav class="container mx-auto flex flex-wrap items-center justify-between px-6 py-5">
+
+            <a href="#home" class="text-2xl font-bold text-sky-500">
+                Aditya Nugraha Syaputra
+            </a>
+
+            <div class="flex flex-wrap gap-5 font-medium">
+                <a href="#home" class="hover:text-sky-500">Home</a>
+                <a href="#about" class="hover:text-sky-500">About</a>
+                <a href="#portfolio" class="hover:text-sky-500">Portfolio</a>
+                <a href="#blog" class="hover:text-sky-500">Blog</a>
+                <a href="#contact" class="hover:text-sky-500">Contact</a>
+            </div>
+
+            <button id="theme-toggle"
+                class="rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold hover:bg-slate-100">
+                🌙 Mode Malam
+            </button>
+
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="pt-36 pb-24">
+        <div class="container mx-auto flex flex-wrap items-center px-6">
+
+            <div class="w-full lg:w-1/2">
+                <h3 class="text-xl font-semibold text-sky-500">
+                    Halo Semua 👋, saya
+                </h3>
+
+                <h1 class="mt-2 text-5xl font-bold text-slate-900">
+                    Aditya Nugraha Syaputra
+                </h1>
+
+                <h2 class="mt-3 text-xl text-slate-500">
+                    Mahasiswa Sistem Informasi
+                </h2>
+
+                <p class="mt-5 mb-8 leading-relaxed text-slate-500">
+                    Selamat datang di website portfolio pribadi saya.
+                    Saya sedang belajar dan mengembangkan kemampuan
+                    di bidang teknologi informasi dan desain web.
+                </p>
+
+                <a href="#contact"
+                    class="rounded-full bg-sky-500 px-8 py-3 font-semibold text-white hover:bg-sky-600">
+                    Hubungi Saya
+                </a>
+            </div>
+
+            <!-- FOTO HOME: FOTO LAMA -->
+            <div class="mt-12 flex w-full justify-center lg:mt-0 lg:w-1/2">
+                <img src="./img/adit.jpg"
+                    alt="Foto Aditya Nugraha Syaputra"
+                    class="mx-auto h-80 w-80 rounded-full object-cover border-8 border-sky-100 shadow-xl">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <div class="about-container">
+
+            <div class="about-heading">
+                <span>GET TO KNOW ME</span>
+                <h2>About <span>Me.</span></h2>
+                <p>Mengenal saya lebih dekat</p>
+            </div>
+
+            <div class="about-card">
+
+                <div class="about-content">
+                    <h3>Halo, Saya Aditya 👋</h3>
+
+                    <h2>Aditya Nugraha Syaputra</h2>
+
+                    <p>
+                        Saya merupakan mahasiswa Program Studi
+                        Sistem Informasi yang memiliki ketertarikan
+                        pada dunia teknologi, komputer, dan
+                        pengembangan website. Saya senang mempelajari
+                        hal baru serta terus meningkatkan kemampuan
+                        dan pengalaman di bidang IT.
+                    </p>
+
+                    <div class="about-info">
+
+                        <div>
+                            <small>Pendidikan</small>
+                            <strong>Sistem Informasi</strong>
+                        </div>
+
+                        <div>
+                            <small>Minat</small>
+                            <strong>Web Development</strong>
+                        </div>
+
+                    </div>
+
+                    <a href="https://www.instagram.com/sadityanugrh?bqrl=MWo0dTFtdzlhYWNmbQ=="
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="about-btn">
+                        Let's Connect ↗
+                    </a>
+
+                </div>
+
+                <!-- FOTO ABOUT: FOTO BARU -->
+                <div class="about-photo">
+                    <div class="photo-frame">
+                        <img src="./img/profil.jpg"
+                            alt="Foto Aditya Nugraha Syaputra">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- SKILLS -->
+            <div class="skills-title">
+                <h3>My Skills</h3>
+                <p>Teknologi yang sedang saya pelajari</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <span>🌐</span>
+                    <h4>HTML</h4>
+                    <p>Struktur Website</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>🎨</span>
+                    <h4>CSS</h4>
+                    <p>Desain Website</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>⚡</span>
+                    <h4>JavaScript</h4>
+                    <p>Interaksi Website</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>💻</span>
+                    <h4>Tailwind CSS</h4>
+                    <p>Responsive Design</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="py-24">
+        <div class="container mx-auto px-6">
+
+            <div class="mb-14 text-center">
+                <h2 class="text-3xl font-bold text-sky-500">
+                    My Portfolio
+                </h2>
+                <p class="mt-3 text-slate-500">
+                    Beberapa kegiatan dan proyek saya
+                </p>
+            </div>
+
+            <div class="grid gap-8 md:grid-cols-3">
+
+                <div class="overflow-hidden rounded-xl bg-white p-5 shadow-lg">
+                    <img src="./img/web-design.jpg"
+                        alt="Web Design"
+                        class="mb-5 h-48 w-full rounded-lg object-cover">
+
+                    <h3 class="mb-3 text-xl font-bold">
+                        Web Design
+                    </h3>
+
+                    <p class="text-slate-500">
+                        Belajar membuat website menggunakan HTML,
+                        CSS, dan Tailwind CSS.
+                    </p>
+                </div>
+
+                <div class="overflow-hidden rounded-xl bg-white p-5 shadow-lg">
+                    <img src="./img/education.jpg"
+                        alt="Education"
+                        class="mb-5 h-48 w-full rounded-lg object-cover">
+
+                    <h3 class="mb-3 text-xl font-bold">
+                        Education
+                    </h3>
+
+                    <p class="text-slate-500">
+                        Mengembangkan pengetahuan melalui kegiatan
+                        dan tugas perkuliahan.
+                    </p>
+                </div>
+
+                <div class="overflow-hidden rounded-xl bg-white p-5 shadow-lg">
+                    <img src="./img/technology.jpg"
+                        alt="Technology"
+                        class="mb-5 h-48 w-full rounded-lg object-cover">
+
+                    <h3 class="mb-3 text-xl font-bold">
+                        Technology
+                    </h3>
+
+                    <p class="text-slate-500">
+                        Mempelajari perkembangan teknologi
+                        dan sistem informasi.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TECHNOLOGY SECTION -->
+    <section class="bg-slate-900 py-20">
+        <div class="container mx-auto px-6 text-center">
+
+            <h2 class="mb-4 text-3xl font-bold text-white">
+                Technology
+            </h2>
+
+            <p class="mb-12 text-slate-400">
+                Teknologi yang sedang saya pelajari
+            </p>
+
+            <div class="grid grid-cols-2 gap-6 md:grid-cols-4">
+
+                <div class="rounded-lg bg-slate-800 p-6 font-bold text-white">
+                    HTML
+                </div>
+
+                <div class="rounded-lg bg-slate-800 p-6 font-bold text-white">
+                    CSS
+                </div>
+
+                <div class="rounded-lg bg-slate-800 p-6 font-bold text-white">
+                    JavaScript
+                </div>
+
+                <div class="rounded-lg bg-slate-800 p-6 font-bold text-white">
+                    Tailwind CSS
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG SECTION -->
+    <section id="blog" class="bg-slate-50 py-24">
+        <div class="container mx-auto px-6">
+
+            <div class="mb-14 text-center">
+                <h2 class="text-3xl font-bold text-sky-500">
+                    My Blog
+                </h2>
+                <p class="mt-3 text-slate-500">
+                    Catatan dan informasi seputar teknologi
+                </p>
+            </div>
+
+            <div class="grid gap-8 md:grid-cols-3">
+
+                <div class="rounded-xl bg-white p-6 shadow">
+                    <h3 class="mb-3 text-xl font-bold">
+                        HTML
+                    </h3>
+                    <p class="text-slate-500">
+                        HTML merupakan bahasa markup untuk
+                        membuat struktur halaman website.
+                    </p>
+                </div>
+
+                <div class="rounded-xl bg-white p-6 shadow">
+                    <h3 class="mb-3 text-xl font-bold">
+                        CSS
+                    </h3>
+                    <p class="text-slate-500">
+                        CSS digunakan untuk mengatur tampilan
+                        dan desain sebuah website.
+                    </p>
+                </div>
+
+                <div class="rounded-xl bg-white p-6 shadow">
+                    <h3 class="mb-3 text-xl font-bold">
+                        JavaScript
+                    </h3>
+                    <p class="text-slate-500">
+                        JavaScript membuat website menjadi
+                        lebih interaktif.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-24">
+        <div class="container mx-auto max-w-2xl px-6">
+
+            <div class="mb-12 text-center">
+                <h2 class="text-3xl font-bold text-sky-500">
+                    Contact Me
+                </h2>
+                <p class="mt-3 text-slate-500">
+                    Silakan kirim pesan kepada saya
+                </p>
+            </div>
+
+            <form id="contactForm">
+
+                <label class="mb-2 block font-semibold">
+                    Nama
+                </label>
+
+                <input id="nama"
+                    type="text"
+                    required
+                    class="mb-5 w-full rounded-lg border p-3"
+                    placeholder="Masukkan nama">
+
+                <label class="mb-2 block font-semibold">
+                    Email
+                </label>
+
+                <input type="email"
+                    required
+                    class="mb-5 w-full rounded-lg border p-3"
+                    placeholder="Masukkan email">
+
+                <label class="mb-2 block font-semibold">
+                    Pesan
+                </label>
+
+                <textarea required
+                    class="mb-5 w-full rounded-lg border p-3"
+                    rows="5"
+                    placeholder="Tulis pesan"></textarea>
+
+                <button type="submit"
+                    class="w-full rounded-full bg-sky-500 py-3 font-bold text-white hover:bg-sky-600">
+                    Kirim Pesan
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 py-10 text-center text-white">
+
+        <h2 class="mb-3 text-2xl font-bold">
+            Aditya Nugraha Syaputra
+        </h2>
+
+        <p class="text-slate-400">
+            Mahasiswa Sistem Informasi
+        </p>
+
+        <p class="mt-6 text-sm text-slate-500">
+            © 2026 Aditya Nugraha Syaputra.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="./src/script.js"></script>
+
+</body>
+
+</html>
